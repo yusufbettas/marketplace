@@ -1,0 +1,444 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+body{
+    font-family: montserrat , sans-serif;
+}
+
+.container{
+    max-width: 1110px;
+    margin: 0 auto;
+  text-align: initial;    /* bunu devtool yerinde deneyerek buldum bu şekilde yaptığım da width girdikten sonra hepsi ortalanark geliyor daha çok kolaylık sağlayacağını düşündüğüm için yaptım */
+    
+}
+
+header{
+  width: 1110px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+    margin-bottom:112px ;
+    
+   li{
+        list-style: none;
+    display: flex;
+    gap: 40px;
+}
+   
+
+} 
+
+.ıcons{
+  display: flex;
+    gap: 40px;
+}
+
+.step-one{
+  width: 1100px;
+  display:flex;
+  
+  
+}
+.step-one-left{
+  
+  width: 445px;
+  padding-right: 30px;
+  padding-top: 58px;
+  text-align: left;
+  
+
+}
+.step-one-left h2{
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing:-0.7px ;
+  color: #212121;
+  margin-bottom: 12px;
+
+}
+
+
+
+.step-one img{
+  width:635px ;
+}
+.step-one-first-p{
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin-bottom: 24px;
+  
+}
+
+.step-one-second-p{
+  font-weight: 700px;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing:-0.4px ;
+  color: #212121;
+  margin-bottom: 32px;
+}
+span{
+  font-weight: 400;
+  font-size: 24px;
+  line-height:34px ;
+  letter-spacing: 0px;
+  color:#C4C4C4;
+  text-decoration: line-through;
+
+}
+
+.step-one a{
+text-decoration: none;
+font-size:23px ;
+line-height: 32px;
+letter-spacing: 0px;
+padding: 16px 40px 16px 40px;
+background-color:#0D6EFD ;
+color: white;
+
+
+}
+
+.step-two{
+  width: 1110px;;
+  margin-top: 56px;
+  margin-bottom: 175px;
+  p{
+    display: flex;
+    margin-bottom: 24px;
+
+  }
+}
+.step-two-img{
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.step-thre{
+  max-width: 1110px;
+  
+}
+
+.step-thre-on{
+  display: flex;
+  margin-bottom:80px;
+}
+.step-thre-under{
+  display: flex;
+}
+.step-thre h6{
+  text-align: left;
+  
+}
+
+.step-thre p{
+  text-align: left;
+}
+.step-thre footer{
+  display: flex;
+}
+.step-thre h6{
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0px;
+}
+.step-thre p{
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+.price{ 
+  font-weight: 700px;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  margin-right: 12px;
+}
+.text{
+  font-weight: 400px;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+.step-four{
+  width: 1110px;
+  margin-bottom: 233px;
+}
+.step-four-on{
+  font-weight: 600;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -0.4px;
+    text-align: left;
+    margin-top: 227px;
+}
+
+.step-four-span{
+  display: inline-block;
+}
+.step-four-under{
+      display: flex;
+    margin-top: 64px;
+    gap: 30px;
+}
+
+.step-fife{
+  width: 1110px;
+  margin-bottom: 200px;
+}
+.step-fife-img{
+display: flex;
+gap: 24px;
+}
+.step-fife-header{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0px;
+  }
+  
+}
+
+.line{
+  width: 1110px;
+  border-bottom: 1px solid black;
+  margin-bottom: 24px;
+  /* burada rengi bilerek siyah yaptım diğer şekilde gözükmüyordu  */
+}
+
+.step-fife-ıcon{
+  display: flex;
+  margin-bottom: 16px;
+  white-space: nowrap;
+  color:#0D6EFD ;
+ a{
+  text-decoration: none;
+  margin-right: 5px;
+   color:#0D6EFD ;
+   font-weight: 600;
+   font-size: 14px;
+   line-height: 24px;
+   letter-spacing: 0px;
+ } 
+ 
+}
+.step-fife-mini-title{
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 21px;
+  letter-spacing: 0px;
+
+}
+.step-fife-img-p{
+ font-weight: 600px;
+ font-size: 20px;
+ line-height: 30px;
+ letter-spacing: 0px;
+
+}
+
+.step-six{
+  width: 1110px;
+  margin-bottom: 120px;
+  h6{
+    display: flex;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+  }
+  h4{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+    letter-spacing: 0px;
+  }
+  p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 32px;
+    letter-spacing: 0px;
+  }
+}
+.step-six-line{
+  border-bottom: 1px solid black;
+}
+
+.step-six img{
+  display: flex;
+  float: inline-end;
+  
+  margin-top: 17px; ;
+  
+}
+
+.step-seven{
+  width: 1110px;
+  height: 354px;
+  background-image: url(assets/step-seven.svg);
+  padding-top: 77px;
+  text-align: center;
+  p{
+    text-align: center;
+  }
+  h6{
+    font-weight: 700;
+    font-size: 40px;
+    line-height:48px ;
+    letter-spacing:-0.4px ;
+    color: white;
+  }
+  a{
+    margin: auto;
+    
+    margin-top: 32px;
+    margin-bottom: 11px
+
+  }
+}
+.step-seven-button{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  margin: 37px auto 23px;
+  gap: 0px;
+  width: 337px;
+  justify-content: space-between;
+
+  
+}
+.step-seven a{
+  text-decoration: none;
+    color: #807E7E;
+    background-color: white;
+    padding: 12px 209px 12px 16px;
+    flex: 1;
+   border-radius: 0;
+   min-width: 0;
+  
+}
+ .step-seven-button img {
+ background-color: #0D6EFD;
+    padding: 12px 12px;
+    border: 1px solid white;
+    margin-top: 31px;
+        margin-bottom: 10px;
+ }
+  
+    
+ 
+ 
+.step-seven p{
+  font-weight: 400;
+    font-size: 12px;
+    line-height: 21px;
+    letter-spacing: 0px;
+    color: white;
+}
+.step-seven{
+  margin-bottom:138px; 
+}
+footer{
+  width: 1110px;
+}
+.footer-on{
+      display: flex;
+    justify-content: space-between;
+    margin-bottom: 160px;
+}
+.footer-un-li{
+  list-style: none;
+  display: ruby;
+  color: black;
+}
+.footer-under{
+  display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.footer-under-social{
+      display: inline-flex;
+    gap: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+/* hocam pc ekranını ikiye bolüp bir tarafta html bir tarafta devtools ile çalışıyordum live tarafında ekranı büyülttüm 4 lü resim olan yer patladı burada chattten yardom aldım ama neden böyle olduğunu anlamadım geri dönüşünüzü bekliyorum hocam */
+img{ max-width:100%; height:auto; display:block; }
+.step-thre-on > div,
+.step-thre-under > div{
+  flex:1;
+  min-width:0;
+}
+
